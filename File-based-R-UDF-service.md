@@ -1,4 +1,4 @@
-## File-based R UDF service
+## Introducing the file-based R UDF service
 
 ### Version
 This file-based R UDF service has been implemented in [version 0.0.1](https://github.com/pramitghosh/openEO.R.UDF/tree/v0.0.1) of this repository.
