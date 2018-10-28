@@ -1,4 +1,4 @@
-## Welcome to the openEO.R.UDF wiki
+## Welcome to the openEO R UDF wiki
 This wiki is meant to provide the background and additional information on how to use this repository.
 
 ### Background
