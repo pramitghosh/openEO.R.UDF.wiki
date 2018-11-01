@@ -18,6 +18,6 @@ These UDF service is being developed for two different languages - Python and R.
 
 ### Architecture
 
-![openEO UDF Architecture](https://lh3.googleusercontent.com/MlWeh_QrifsTlf7xygBI_RwoOzLfdwb59aVUFauWDtiFC_WYwgfODFPvWqcKony39npd07rHDLT9YzfBl_BGcvR9qZuM_N9IL9o4SHeTBZVcdMp1r6zm4bWCZo3VGdF5I7-rdRRkvWlZo4_-1SLO0vYzNgQ7p1jONy9f7uzmjpcYHErb5PVReS52oBiTfV3gF7kAK7mJO6L1QHsbOlfajcydmAGjE_1MFAuZeVuSUtxdwVTP066bwMsNBdn7k-PLFBhdkCs44cKbBOxSjMll_9AU78AOZffsvozM087mN7tnRb2rXT8Cx9W9oYeKQLYmOYzwgtQmjTQ3tNzUMQkUMRkfpaUaouMEG1Y19ZatPshcP-ktEpMBziE70MixGS48le6ZdHzf5pzSrJA3W0AHHDynLuaeDtUuDvn4DA7PvYe1viNLjUf6iGannPLo1JfrqzNjm1hE9yRa8FgrMGNmRwZTx8KxveVuL2FGXS0h63HmSN_lbAs0lftbApsdWZwuPP4u_lh79bbas56lNP9aefGV0pO5NX00kpt45yrT_Y1bVgSMrbbBO7q832EZVVUbgTut-uoJsAhcFdca6O4e5hoISBnvYd2gzULIRK36DaDbjxluyWXAEUDVFerKeE4dW_MnmQkhk6uhs2XAXkfoRO0M=w922-h581-no)
+![openEO UDF Architecture](https://github.com/pramitghosh/openEO.R.UDF/blob/master/data/openeo_github.png)
 
 In the openEO API, the different clients interact with the different backends through the openEO API which acts as a common language understood by both the clients and the backends. The UDF service is not accessible to the clients directly but only through the backends and hence the UDF service's internal operations are abstracted to the user.
