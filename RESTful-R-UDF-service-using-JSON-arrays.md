@@ -2,6 +2,9 @@
 
 The web-based RESTful R UDF service has two implementation strategies both of which use nested JSON arrays to transmit EO data to and from it. The backend converts the EO data to JSON arrays containing the pixel values and transmits them using HTTP POST requests containing the JSON as its body. The response body also contains EO data in its body.
 
+## Overview of Strategy
+![Strategy 2](https://github.com/pramitghosh/openEO.R.UDF/blob/master/data/strategy_2.png)
+
 ## JSON structure
 
 The JSON schema is almost similar to the one developed for the Python implementation of UDFs (Open-EO/openeo-udf) with minor variations. Overviews are shown for strategies 2A and 2B.
