@@ -29,8 +29,7 @@ The JSON schema is almost similar to the one developed for the Python implementa
                                "east": 702960,
                                "height": 10,
                                "width": 10
-                            },
-              },
+                            },              
               "end_times": [
                 "2017-05-11T08:16:11 CEST",
                 "2017-05-21T08:20:11 CEST",
