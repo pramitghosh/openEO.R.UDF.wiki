@@ -1,4 +1,4 @@
-# RESTful R UDF service using base64 encoded string
+# R UDF service using base64 encoded string
 
 This strategy also uses HTTP POST requests to transmit data to and from the UDF service, similar to the strategy using JSON arrays. In this case, however, the POST body contains a base64 encoded string of a ZIP file containing multiple binary GeoTIFF files. The semantics of these files (timestamps, band names etc.) are handled using a JSON array (currently of a JSON string) which is embedded in the POST body together with the string itself.
 
