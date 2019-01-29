@@ -1,4 +1,4 @@
-# RESTful R UDF service using JSON arrays
+# R UDF service using JSON arrays
 
 The web-based RESTful R UDF service has two implementation strategies both of which use nested JSON arrays to transmit EO data to and from it. The backend converts the EO data to JSON arrays containing the pixel values and transmits them using HTTP POST requests containing the JSON as its body. The response body also contains EO data in its body.
 
