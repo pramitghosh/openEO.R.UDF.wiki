@@ -13,7 +13,7 @@ The JSON schema is almost similar to the one developed for the Python implementa
 {
     "code":{
               "language": "R",
-              "source": "function(obj){\r\n max(obj) \r\n",
+              "source": "function(obj){\r\n max(obj) \r\n}",
               "dim_mod": "time"
            },
     "data":{
