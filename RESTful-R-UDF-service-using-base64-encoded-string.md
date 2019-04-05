@@ -3,7 +3,7 @@
 This strategy also uses HTTP POST requests to transmit data to and from the UDF service, similar to the strategy using JSON arrays. In this case, however, the POST body contains a base64 encoded string of a ZIP file containing multiple binary GeoTIFF files. The semantics of these files (timestamps, band names etc.) are handled using a JSON array (currently of a JSON string) which is embedded in the POST body together with the string itself.
 
 ## Overview of Strategy
-![Strategy 3](https://github.com/pramitghosh/openEO.R.UDF/blob/master/data/strategy_3.png)
+![Strategy 3](https://github.com/pramitghosh/openEO.R.UDF/blob/master/man/figures/strategy_3.png)
 
 ## JSON structure
 The JSON schema for this strategy is somewhat different from that of the that of Strategies 2A and 2B. A brief overview of it is shown below
